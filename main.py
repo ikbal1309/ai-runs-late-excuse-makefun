@@ -7,7 +7,7 @@ OUTPUT_PATH = Path("/output/entry.txt")
 
 EXCUSE = (
     "Sorry I'm late—I hallucinated an 8:30 all-hands, stayed for Q&A, "
-    "and assigned you three action items."
+    "and volunteered you for three action items due at noon."
 )
 
 
